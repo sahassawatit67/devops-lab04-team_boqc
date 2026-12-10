@@ -26,7 +26,9 @@ class TestCalculator(unittest.TestCase):
             modulo(7, 0)
 
     def test_average(self):
-        self.assertEqual(average([2, 4, 6]), 4)       
+        self.assertEqual(average([2, 4, 6]), 4)
+        with self.assertRaises(ValueError):
+            average([])     
 
 
 if __name__ == "__main__":
